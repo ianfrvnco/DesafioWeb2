@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página Inicial</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+    <header id="header">
+        <img src="img/Logo.png" alt="Logo" class="logo">
+
+        <h1 class="titulo">e-Indi</h1>
+    </header>
+    <section class="sobre-nos">
+        <h2>Bem-vindo ao e-Indi!</h2>
+        <div class="descricao">
+            <pre><code>
+    const eIndiStudio = {
+        nome: "e-Indi Studio",
+        tipo: "Estúdio Independente",
+        estilo: ["Pixel Art", "Retro", "Inspirado nos anos 80 e 90"],
+        missão: () => {
+           return "Levar diversão autêntica e nostálgica para jogadores de todas as idades.";
+        },
+        contato: {
+            email: "contato@eindi.dev",
+            redes: ["@eIndi_Games"]
+        }
+    };
+
+        console.log(`🎮 Bem-vindo à ${eIndi.nome}!`);
+        console.log(`💫 Nossa missão: ${eIndi.missão()}`);
+</code></pre>
+        </div>
+
+    </section>
+    <div class="destaques">
+        <h1 id="jogos-destaques">Jogos em Destaque</h1>
+
+        <section class="grid-container">
+            <div class="jogo">
+                <h2>Lightguide</h2>
+                <img class="imagemGame" style="width=300px; height=300px" src="./img/Lightguide.png">
+                <p class="plataforma">PC</p>
+                <p>Gênero: Aventura</p>
+                <div class="buttons">
+                    <button class="mais-info">Mais informações</button>
+                </div>
+            </div>
+            <div class="jogo">
+                <h2>Synthbound</h2>
+                <img class="imagemGame" style="width=300px; height=300px" src="./img/Synthbound.png">
+                <p class="plataforma">PC</p>
+                <p>Gênero: Metroidvania</p>
+                <div class="buttons">
+                    <button class="mais-info">Mais informações</button>
+                </div>
+            </div>
+            <div class="jogo">
+                <h2>Neo Drift</h2>
+                <img class="imagemGame" style="width=300px; height=300px" src="./img/NeoDrift.png">
+                <p class="plataforma">PC</p>
+                <p>Gênero: Corrida</p>
+                <div class="buttons">
+                    <button class="mais-info">Mais informações</button>
+                </div>
+            </div>
+            <div class="jogo">
+                <h2>Verdant Veil</h2>
+                <img class="imagemGame" style="width=300px; height=300px" src="./img/VerdantVeil.png">
+                <p class="plataforma">PC</p>
+                <p>Gênero: Farming Simulator</p>
+                <div class="buttons">
+                    <button class="mais-info">Mais informações</button>
+                </div>
+
+            </div>
+        </section>
+    </div>
+
+    <section class="trailer-destaque">
+        <h1>Trailer: Lead The Dragon</h1>
+        <div class="trailer">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/Har72JdTJ90"
+                title="YouTube video player" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </section>
+
+    <section class="comunidade">
+
+        <h1>O que os jogadores estão dizendo</h1>
+        <div class="depoimentos">
+            <section class="grid-container">
+                <blockquote>
+                    <p>"Lightguide me fez lembrar dos clássicos da infância. Arte linda e trilha sonora envolvente!"</p>
+                    <footer>— @RetroPlayer99</footer>
+                </blockquote>
+                <blockquote>
+                    <p>"Synthbound é uma obra-prima indie. Jogabilidade fluida e ambientação incrível!"</p>
+                    <footer>— @RealGamer</footer>
+                </blockquote>
+                <blockquote>
+                    <p>"Verdant Veil é meu refúgio digital. Relaxante e viciante!"</p>
+                    <footer>— @WebertyFrog</footer>
+                </blockquote>
+            </section>
+        </div>
+
+    </section>
+
+    <section class="formulario">
+        <h1>Entre em contato</h1>
+        <form action="#" method="post" class="formulario-contato">
+            <h4 for="nome">Nome:</h4>
+            <input type="text" id="nome" name="nome" required>
+
+            <h4 for="email">E-mail:</h4>
+            <input type="email" id="email" name="email" required>
+
+            <h4 for="mensagem">Mensagem:</h4>
+            <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+</body>
+
+</html>
